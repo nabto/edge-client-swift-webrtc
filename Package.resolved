@@ -14,8 +14,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/nabto/edge-client-swift.git",
       "state" : {
-        "revision" : "81adfd528eb6db60ebe6f43a479208e32d7741fe",
-        "version" : "4.0.2"
+        "revision" : "bf6e35774908d5aeea2d1ae0323b4c85929e9588",
+        "version" : "4.1.0"
       }
     },
     {
